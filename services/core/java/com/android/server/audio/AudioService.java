@@ -388,7 +388,9 @@ public class AudioService extends IAudioService.Stub
         5,  // STREAM_VOICE_CALL
         7,  // STREAM_SYSTEM
         7,  // STREAM_RING
+        // zzmeow add max music index as 25 begin
         25, // STREAM_MUSIC
+        // zzmeow add max music index as 25 end
         7,  // STREAM_ALARM
         7,  // STREAM_NOTIFICATION
         15, // STREAM_BLUETOOTH_SCO
